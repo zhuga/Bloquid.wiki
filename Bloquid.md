@@ -1,1 +1,1 @@
-[conception](https://goo.gl/w8LTrh)
+[White paper](https://goo.gl/w8LTrh)
